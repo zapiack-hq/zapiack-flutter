@@ -2,6 +2,10 @@
 
 All notable changes to zapiack are listed here. Versions follow [semantic versioning](https://semver.org).
 
+## 0.3.1
+
+- Needs Zapiack for Android 0.3.1, which fixes extra text lines not showing and makes laid-out notifications fit the screen.
+
 ## 0.3.0
 
 - Needs Zapiack for Android 0.3.0. Urgent pushes drop down from the top on Android.
