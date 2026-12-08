@@ -105,6 +105,8 @@ await sub.cancel(); // leaves the channel when the last listener cancels
 
 ## Voice and video calls
 
+> **Pilot beta.** Voice & Video is in pilot beta, so your account needs access first: request it in the Zapiack dashboard under **Voice & Video**. Until you are approved, creating a room, starting a call or minting a token fails with HTTP 403 and the error code `calls_pilot_access_required`.
+
 One-to-one and group calls: microphone, camera (front and back), screen sharing, mute, speaker, and recovery when the phone changes network. The media protocol client is written for this SDK, so there is no mediasoup package behind it. The WebRTC engine is [`flutter_webrtc`](https://pub.dev/packages/flutter_webrtc), which this package depends on (it carries the native WebRTC library, so it adds to the size of every app that uses `zapiack`, push-only ones included).
 
 Set `minSdk` to 24 or higher on Android and add the permissions to `android/app/src/main/AndroidManifest.xml`:
