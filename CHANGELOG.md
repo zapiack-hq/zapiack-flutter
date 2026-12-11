@@ -2,6 +2,10 @@
 
 All notable changes to zapiack are listed here. Versions follow [semantic versioning](https://semver.org).
 
+## 0.3.2
+
+- Needs Zapiack for Android 0.3.2, which stops laid-out notifications being cut off while collapsed.
+
 ## 0.3.1
 
 - Needs Zapiack for Android 0.3.1, which fixes extra text lines not showing and makes laid-out notifications fit the screen.

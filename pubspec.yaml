@@ -1,6 +1,6 @@
 name: zapiack
 description: "The Zapiack SDK for Flutter: push notifications, live messaging and voice and video calls in one package."
-version: 0.3.1
+version: 0.3.2
 homepage: https://zapiack.com
 documentation: https://docs.zapiack.com/push/client-sdks
 repository: https://github.com/zapiack-hq/zapiack-flutter

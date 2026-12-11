@@ -55,5 +55,5 @@ kotlin {
 }
 
 dependencies {
-    api("com.zapiack:zapiack-android:0.3.1")
+    api("com.zapiack:zapiack-android:0.3.2")
 }
